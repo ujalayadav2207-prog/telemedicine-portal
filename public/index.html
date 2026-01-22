@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telemedicine Portal - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Secure and low-bandwidth telemedicine portal for remote consultations.">
+    <meta name="keywords" content="telemedicine, rural health, online doctor, low bandwidth, remote consultation">
+    <meta name="author" content="Telemedicine Team">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to Telemedicine Portal</h1>
+        </header>
+        <main>
+            <section id="auth-section" class="card">
+                <h2>Login / Register</h2>
+                <form id="auth-form">
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required autocomplete="current-password">
+                    </div>
+                    <div class="form-group">
+                        <label for="role">I am a:</label>
+                        <select id="role" name="role">
+                            <option value="patient">Patient</option>
+                            <option value="doctor">Doctor</option>
+                        </select>
+                    </div>
+                    <button type="submit" id="login-button">Login</button>
+                    <button type="button" id="register-button">Register</button>
+                </form>
+                <p id="auth-message" class="message"></p>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Telemedicine Portal. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

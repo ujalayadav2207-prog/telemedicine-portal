@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telemedicine Portal - Consultation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Lightweight chat-based consultation interface.">
+    <meta name="keywords" content="chat, consultation, telemedicine, low bandwidth">
+    <meta name="author" content="Telemedicine Team">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Consultation Chat</h1>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html">Back to Dashboard</a></li>
+                    <li><a href="#" id="logout-button-chat">Logout</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="chat-main">
+            <div class="chat-window card">
+                <div id="chat-messages" class="chat-messages">
+                    <!-- Chat messages will be loaded here -->
+                    <p class="chat-message received"><span>Doctor:</span> Hello, how can I help you today?</p>
+                    <p class="chat-message sent"><span>Patient:</span> I have a fever and cough.</p>
+                </div>
+                <form id="chat-form" class="chat-input">
+                    <input type="text" id="chat-input-field" placeholder="Type your message..." autocomplete="off">
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </main>
+        <footer>
+            <p>&copy; 2026 Telemedicine Portal. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="js/api.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telemedicine Portal - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Telemedicine portal dashboard for patients and doctors.">
+    <meta name="keywords" content="dashboard, telemedicine, rural health, online doctor">
+    <meta name="author" content="Telemedicine Team">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dashboard</h1>
+            <nav>
+                <ul>
+                    <li><a href="#" id="appointments-link">Appointments</a></li>
+                    <li><a href="#" id="history-link">History</a></li>
+                    <li><a href="#" id="chat-link">Chat</a></li>
+                    <li><a href="#" id="logout-button">Logout</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="welcome-section" class="card">
+                <h2 id="welcome-message">Welcome, User!</h2>
+                <p>Your role: <span id="user-role"></span></p>
+            </section>
+
+            <section id="emergency-contact-section" class="card">
+                <h2>Emergency Contact</h2>
+                <div id="emergency-contact-display">
+                    <!-- Emergency contact info will be loaded here -->
+                    <p>No emergency contact set.</p>
+                </div>
+                <button id="edit-emergency-contact-button">Add/Update Contact</button>
+                <form id="emergency-contact-form" style="display: none;">
+                    <div class="form-group">
+                        <label for="ec-name">Contact Name:</label>
+                        <input type="text" id="ec-name" name="name" autocomplete="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="ec-relationship">Relationship:</label>
+                        <input type="text" id="ec-relationship" name="relationship">
+                    </div>
+                    <div class="form-group">
+                        <label for="ec-phone">Phone Number:</label>
+                        <input type="tel" id="ec-phone" name="phone" autocomplete="tel">
+                    </div>
+                    <button type="submit" id="save-ec-button">Save</button>
+                    <button type="button" id="cancel-ec-button">Cancel</button>
+                </form>
+                 <p id="ec-message" class="message"></p>
+            </section>
+
+            <section id="appointments-section" class="card" style="display:none;">
+                <h2>Your Appointments</h2>
+                <div id="appointment-list">
+                    <!-- Appointments will be loaded here -->
+                    <p>No upcoming appointments.</p>
+                </div>
+                <button id="book-appointment-button">Book New Appointment</button>
+            </section>
+
+            <section id="history-section" class="card" style="display:none;">
+                <h2>Visit History</h2>
+                <div id="history-list">
+                    <!-- Visit history will be loaded here -->
+                    <p>No past visits.</p>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Telemedicine Portal. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
